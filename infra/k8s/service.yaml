@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: skillful-austin-b6fe82dc2d-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: skillful-austin-b6fe82dc2d
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
